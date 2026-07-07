@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Business Intelligence Dashboard",
+  "description": "A modern, responsive healthcare BI dashboard with patients, doctors, appointments, revenue analytics, real-time alerts, and Gemini AI-driven insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
